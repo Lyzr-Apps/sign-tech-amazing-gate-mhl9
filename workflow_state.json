@@ -1,0 +1,16 @@
+{
+  "agents": {
+    "sign_to_text_refinement": {
+      "agent_id": "69a298d8bb857be96e3e20f4",
+      "name": "Sign-to-Text Refinement Agent"
+    },
+    "text_to_sign_guide": {
+      "agent_id": "69a298d9b465805dc60ec981",
+      "name": "Text-to-Sign Guide Agent"
+    },
+    "signlingo_help": {
+      "agent_id": "69a298d9a96eb35aa78a9d28",
+      "name": "SignLingo Help Agent"
+    }
+  }
+}

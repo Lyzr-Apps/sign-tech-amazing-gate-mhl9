@@ -1,0 +1,20 @@
+{
+  "agent_name": "Sign-to-Text Refinement Agent",
+  "agent_id": "69a298d8bb857be96e3e20f4",
+  "description": "Receives raw gesture predictions from the CV model and refines them into grammatically correct, contextually coherent natural language sentences. Handles multi-sign sequences and disambiguates similar gestures.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "refined_text": "string",
+    "confidence": "string",
+    "sign_language": "string",
+    "notes": "string"
+  },
+  "example_response": {
+    "refined_text": "The grammatically correct, natural language sentence",
+    "confidence": "Confidence level: high, medium, or low",
+    "sign_language": "The sign language standard used (ASL, BSL, ISL)",
+    "notes": "Any disambiguation notes or alternative interpretations"
+  }
+}

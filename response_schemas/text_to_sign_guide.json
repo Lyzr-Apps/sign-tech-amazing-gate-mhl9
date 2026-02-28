@@ -1,0 +1,62 @@
+{
+  "agent_name": "Text-to-Sign Guide Agent",
+  "agent_id": "69a298d9b465805dc60ec981",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "original_text": {
+      "type": "string",
+      "description": "The original text input"
+    },
+    "sign_language": {
+      "type": "string",
+      "description": "The target sign language standard (ASL, BSL, ISL)"
+    },
+    "total_steps": {
+      "type": "number",
+      "description": "Total number of steps"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "step_number": {
+            "type": "number",
+            "description": "Step number"
+          },
+          "sign_word": {
+            "type": "string",
+            "description": "The word or phrase being signed"
+          },
+          "hand_shape": {
+            "type": "string",
+            "description": "Description of the hand shape"
+          },
+          "position": {
+            "type": "string",
+            "description": "Position relative to body"
+          },
+          "movement": {
+            "type": "string",
+            "description": "Movement description"
+          },
+          "facial_expression": {
+            "type": "string",
+            "description": "Required facial expression"
+          },
+          "tip": {
+            "type": "string",
+            "description": "Additional tip for this sign"
+          }
+        }
+      },
+      "description": "Array of step-by-step instructions"
+    },
+    "grammar_note": {
+      "type": "string",
+      "description": "Note about sign language grammar differences from spoken English"
+    }
+  }
+}

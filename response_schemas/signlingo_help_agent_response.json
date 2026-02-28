@@ -1,0 +1,22 @@
+{
+  "agent_name": "SignLingo Help Agent",
+  "agent_id": "69a298d9a96eb35aa78a9d28",
+  "description": "Conversational assistant that answers user questions about the app, sign language basics, supported languages, accessibility features, and troubleshooting.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "related_topics": [
+      "string"
+    ],
+    "category": "string"
+  },
+  "example_response": {
+    "answer": "The helpful response to the user's question",
+    "related_topics": [
+      "sample string"
+    ],
+    "category": "Category of the question: app-usage, sign-language, troubleshooting, accessibility, general"
+  }
+}

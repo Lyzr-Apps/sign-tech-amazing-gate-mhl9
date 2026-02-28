@@ -1,0 +1,42 @@
+{
+  "agent_name": "Text-to-Sign Guide Agent",
+  "agent_id": "69a298d9b465805dc60ec981",
+  "description": "Takes user-typed text and generates detailed step-by-step sign language instructions for the selected sign language (ASL/BSL/ISL), describing hand shapes, movements, and facial expressions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "original_text": "string",
+    "sign_language": "string",
+    "total_steps": "number",
+    "steps": [
+      {
+        "step_number": "number",
+        "sign_word": "string",
+        "hand_shape": "string",
+        "position": "string",
+        "movement": "string",
+        "facial_expression": "string",
+        "tip": "string"
+      }
+    ],
+    "grammar_note": "string"
+  },
+  "example_response": {
+    "original_text": "The original text input",
+    "sign_language": "The target sign language standard (ASL, BSL, ISL)",
+    "total_steps": 0,
+    "steps": [
+      {
+        "step_number": 0,
+        "sign_word": "The word or phrase being signed",
+        "hand_shape": "Description of the hand shape",
+        "position": "Position relative to body",
+        "movement": "Movement description",
+        "facial_expression": "Required facial expression",
+        "tip": "Additional tip for this sign"
+      }
+    ],
+    "grammar_note": "Note about sign language grammar differences from spoken English"
+  }
+}

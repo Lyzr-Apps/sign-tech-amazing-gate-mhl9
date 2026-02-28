@@ -1,0 +1,25 @@
+{
+  "agent_name": "Sign-to-Text Refinement Agent",
+  "agent_id": "69a298d8bb857be96e3e20f4",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "refined_text": {
+      "type": "string",
+      "description": "The grammatically correct, natural language sentence"
+    },
+    "confidence": {
+      "type": "string",
+      "description": "Confidence level: high, medium, or low"
+    },
+    "sign_language": {
+      "type": "string",
+      "description": "The sign language standard used (ASL, BSL, ISL)"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Any disambiguation notes or alternative interpretations"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "sign_to_text_agent",
+      "type": "Agent",
+      "label": "Sign-to-Text Refinement Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "text_to_sign_agent",
+      "type": "Agent",
+      "label": "Text-to-Sign Guide Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "help_agent",
+      "type": "Agent",
+      "label": "SignLingo Help Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "sign_to_text_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "text_to_sign_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "help_agent"
+    }
+  ]
+}

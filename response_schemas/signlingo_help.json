@@ -1,0 +1,24 @@
+{
+  "agent_name": "SignLingo Help Agent",
+  "agent_id": "69a298d9a96eb35aa78a9d28",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "answer": {
+      "type": "string",
+      "description": "The helpful response to the user's question"
+    },
+    "related_topics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Related topics the user might want to know about"
+    },
+    "category": {
+      "type": "string",
+      "description": "Category of the question: app-usage, sign-language, troubleshooting, accessibility, general"
+    }
+  }
+}
